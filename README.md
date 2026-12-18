@@ -1,5 +1,7 @@
 # CNFX CB ESP32S3 1
 
+*2026-11-25 - 2026-11-27*
+
 ESP32-S3 carrier board for the cnfx series with USB-C, CAN interface, 5V 2A input efuse, RGB LED and buzzer.
 
 Documentation: [Valrobotik Docs](https://docs.valrobotik.fr/sdl/architecture/cnfx-cb-esp32s3-1)
@@ -12,6 +14,10 @@ Documentation: [Valrobotik Docs](https://docs.valrobotik.fr/sdl/architecture/cnf
 - TPS259472A (5A input eFuse)
 - WS2812B (RGB addressable LED)
 - MLT-5020 (buzzer)
+
+## Related repositories
+
+- [Valrobotik/cnfx-can](https://github.com/Valrobotik/cnfx-can) (shared CNFX CAN library)
 
 ## Top preview
 
